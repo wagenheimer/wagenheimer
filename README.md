@@ -1,7 +1,7 @@
 <h1 align="center">Cezar Wagenheimer</h1>
 
 <p align="center">
-  <b>Full-stack developer, game creator and entrepreneur — building software for over 30 years.</b><br>
+  <b>I learned to read on an MSX. I've been making software and games ever since.</b><br>
   C# · .NET · Unity · .NET MAUI · Blazor · MonoGame
 </p>
 
@@ -16,7 +16,7 @@
 
 ### 👋 About me
 
-I'm a developer from **Londrina, Brazil**, writing software since the 8-bit days. Programming isn't just my job, it's what I do every day: client systems, games and open source, often all in the same week.
+My dad gave me a Hotbit when I was six and said it would be my future. He was right: the BASIC book in the box turned into 30+ years of software, a custom-software company and game studios with games on Steam, Switch, Xbox and mobile. I'm a developer from **Londrina, Brazil**. Programming isn't just my job, it's what I do every day: client systems, games and open source, often all in the same week.
 
 Former **Intel Software Innovator**. I like taking old hardware apart, measuring how it actually works, and turning that into something people can run today.
 
@@ -58,15 +58,17 @@ Former **Intel Software Innovator**. I like taking old hardware apart, measuring
 
 ---
 
-### 🕹️ MSX preservation
+### 🕹️ MSX — the projects closest to my heart
 
-[![MSX projects](https://wagenheimer.github.io/assets/banner.png)](https://wagenheimer.github.io/)
+Now I'm going back to where it started: rebuilding Konami's **King's Valley** from the cartridge, as the warm-up for my own puzzle-platformer with a level editor anyone can share from. Everything lives at **[msx.wagenheimer.com](https://msx.wagenheimer.com/)**.
+
+[![Cezar's MSX workshop](https://msx.wagenheimer.com/assets/banner.png)](https://msx.wagenheimer.com/)
 
 | Project | What it is |
 | --- | --- |
-| **[King's Valley II](https://github.com/wagenheimer/kings-valley-2)** | Complete remake of the 1988 Konami classic for Windows, Linux and macOS: 60 stages, native MSX1 and MSX2 graphics, Edit Contest and a level editor. · [Site](https://wagenheimer.github.io/kings-valley-2/) |
-| **[King's Valley I](https://github.com/wagenheimer/kings-valley-1)** | Research preview that rebuilds the 1985 original from the cartridge: extraction, room viewer and a gameplay lab. · [Site](https://wagenheimer.github.io/kings-valley-1/) |
-| **[MSXScope](https://github.com/wagenheimer/MsxAudio)** | Music player and soundtrack extractor with PSG (AY-3-8910) and Konami SCC emulation. Exports WAV, MP3 and MIDI. · [Site](https://wagenheimer.github.io/MsxAudio/) |
+| **[King's Valley II](https://github.com/wagenheimer/kings-valley-2)** | Complete remake of the 1988 Konami classic for Windows, Linux and macOS: 60 stages, native MSX1 and MSX2 graphics, Edit Contest and a level editor. · [Site](https://msx.wagenheimer.com/kings-valley-2/) |
+| **[King's Valley I](https://github.com/wagenheimer/kings-valley-1)** | Research preview that rebuilds the 1985 original from the cartridge: extraction, room viewer and a gameplay lab. · [Site](https://msx.wagenheimer.com/kings-valley-1/) |
+| **[MSXScope](https://github.com/wagenheimer/MsxAudio)** | Music player and soundtrack extractor with PSG (AY-3-8910) and Konami SCC emulation. Exports WAV, MP3 and MIDI. · [Site](https://msx.wagenheimer.com/MsxAudio/) |
 
 <sub>No ROMs are included in any of these projects.</sub>
 
@@ -104,7 +106,7 @@ Production-tested packages from our own shipped games. All install by Git URL th
 
 Casual match-3 and solitaire adventures, published on **Steam (15+)**, **Nintendo Switch**, **Xbox**, **App Store**, **Google Play** and the **Microsoft Store**. A few of them:
 
-**Hope's Farm 2** (2025) · **Ancient Relics – Egypt** · **Dreams of a Geisha** · **Storm Tale 2** · **Secrets of Magic** series · **Hope's Farm** · **Fishwitch Halloween** · **Day of the Dead: Solitaire Collection** · **Tales of the Orient: The Rising Sun** · **Heroes from the Past: Joan of Arc**
+**Ancient Relics – Egypt** (yes, King's Valley's fault) · **Hope's Farm 2** (2025) · **Dreams of a Geisha** · **Storm Tale 2** · **Secrets of Magic** series · **Hope's Farm** · **Fishwitch Halloween** · **Day of the Dead: Solitaire Collection** · **Tales of the Orient: The Rising Sun** · **Heroes from the Past: Joan of Arc**
 
 👉 Full catalog at **[wagenheimer.com/games](https://wagenheimer.com/games)**
 
