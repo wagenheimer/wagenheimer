@@ -60,6 +60,7 @@ I founded **[CW Software](https://cwsoftware.com.br)** in Londrina in 2016. We b
 | 🔎 | **Fast websites, SEO and Google Ads** for people who need to be found. | Fabiano Perito |
 
 **How we work:** clear scope before the first line of code, a working version to test at every stage, and support after delivery.
+
 **Stack:** .NET 10 · C# · Blazor · .NET MAUI · ASP.NET Core · PostgreSQL · SQL Server · Docker
 
 The same care that ships a game through Nintendo and Microsoft certification goes into every client system. 👉 **[See the cases](https://cwsoftware.com.br)**
