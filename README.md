@@ -30,7 +30,7 @@
 | **1-4** | **Bomberman**, which my dad loved as much as I did. **Bubble Bobble** with my sister. Penguin Adventure, Knightmare, Castle Excellent, Circus Charlie, Bump 'n' Jump. |
 | **2-1** | 💔 The world moved to the PC and I had to **sell my MSX**. From MSX2 colours and Konami music to a **green phosphor CGA monitor** and a **PC speaker** beeping at me. What a downgrade. |
 | **2-2** | Years later, **emulators** brought the games back. Like visiting your childhood home and finding it still standing. |
-| **3-1** | Programming never stopped being my life: **30+ years** of software, and **[CW Software](https://cwsoftware.com.br)**, my own company. Along the way, **Intel Software Innovator**. |
+| **3-1** | Programming never stopped being my life: **30+ years** of software, and in 2016 I founded **[CW Software](https://cwsoftware.com.br)**, my own company. Along the way, **Intel Software Innovator**. |
 | **3-2** | The childhood dream came true: **Seven Sails Games** and **Green Sauce Games**, with **30+ games** on Steam, Switch, Xbox and mobile, and millions of downloads. **Ancient Relics – Egypt** has a lot of King's Valley in it. |
 | **4-1** | AI finally gave me back the time. I rebuilt **King's Valley II** from the cartridge, and the day the first stage ran, Vick walking across the screen in my own code... wow. |
 | **4-2** | ⏳ *Now loading:* my **own** King's Valley–style puzzle-platformer, with a level editor where everyone can build, share and play each other's pyramids. Commercially viable or not, I'm making it. |
@@ -43,6 +43,26 @@
 - 🏺 **Rebuilding:** Konami's MSX classics, measured against the original cartridge.
 - 🎧 **On repeat:** the King's Valley II soundtrack. Still. Seriously.
 - 🎯 **Next:** the puzzle-platformer I have wanted to make since I was six.
+
+---
+
+## 💼 CW Software: .NET MAUI & Blazor, made to measure
+
+<a href="https://cwsoftware.com.br"><img align="right" src="https://img.shields.io/badge/cwsoftware.com.br-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="CW Software"></a>
+
+I founded **[CW Software](https://cwsoftware.com.br)** in Londrina in 2016. We build custom systems, apps and SaaS platforms on one .NET codebase that covers the web, the phone and Windows. And there is no account manager in between: **you talk to me, and I write the code.**
+
+| | What we build | Real cases |
+| :---: | --- | --- |
+| 🌐 | **SaaS platforms and web systems in Blazor**: registrations, finance, reports, per-role logins, ready to sell as subscriptions. | SafeB · PrumoOps |
+| 📱 | **Android and iOS apps in .NET MAUI**, published to the stores, that keep working in the field without internet and sync when the signal comes back. | Avevix · ISISys · SilvaData |
+| 📡 | **Apps and programs that talk to equipment**: scales, sensors and modules over Bluetooth, serial and IoT, on the phone or on Windows, with telemetry and auto-update. | Celmi · Analisador Automotivo |
+| 🔎 | **Fast websites, SEO and Google Ads** for people who need to be found. | Fabiano Perito |
+
+**How we work:** clear scope before the first line of code, a working version to test at every stage, and support after delivery.
+**Stack:** .NET 10 · C# · Blazor · .NET MAUI · ASP.NET Core · PostgreSQL · SQL Server · Docker
+
+The same care that ships a game through Nintendo and Microsoft certification goes into every client system. 👉 **[See the cases](https://cwsoftware.com.br)**
 
 ---
 
@@ -114,10 +134,16 @@ Production-tested in our own shipped games. All install by Git URL through the U
 | **[UnityTk2dPorter](https://github.com/wagenheimer/UnityTk2dPorter)** | Migrates 2D Toolkit projects to native Unity: sprites, buttons and text. |
 | **[UnityUtils](https://github.com/wagenheimer/UnityUtils)** | Editor utilities: bootstrap scene kit, project cleanup, mobile optimizer and more. |
 
-### 🧩 .NET, MonoGame & mobile
+### 🧩 .NET MAUI, Blazor & .NET
+
+Free tools from **[CW Software](https://github.com/CW-Software-Apps)** and from me for the .NET community.
 
 | Project | What it does |
 | --- | --- |
+| **[Papiro](https://github.com/CW-Software-Apps/Papiro-MAUI-HtmlToPDF)** | Free native HTML-to-PDF library for .NET MAUI on iOS, Android and Windows. |
+| **[MAUI Forge](https://github.com/CW-Software-Apps/maui-forge)** | Version, build artifact and deployment manager for .NET MAUI apps. |
+| **[resx-lint](https://github.com/CW-Software-Apps/resx-lint)** | .resx localization quality tool: validates keys against XAML and C#, fixes duplicates, AI translation, web editor and MSBuild integration. |
+| **[seo-forge](https://github.com/CW-Software-Apps/seo-forge)** | SEO and GEO toolkit for AI coding agents, with native Blazor/.NET and IndexNow support. |
 | **[MonoGameHelper](https://github.com/wagenheimer/MonoGameHelper)** | MonoGame utility library: multi-input cursor, audio, modal UI stack, resolution independence, atlases and JSON localization. |
 | **[MAUIBleScanner](https://github.com/wagenheimer/MAUIBleScanner)** | Bluetooth Low Energy scanner for .NET MAUI (iOS/Android) with real-time RSSI analysis. |
 | **[RongtaBleSdk](https://github.com/wagenheimer/RongtaBleSdk)** | Unofficial .NET MAUI SDK for printing labels over BLE on the Rongta RPP30, reverse-engineered on real hardware. |
