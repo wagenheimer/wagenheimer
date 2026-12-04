@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cezar Wagenheimer</title>
+  <desc id="desc">An MSX boot screen that types: Hi! I'm Cezar Wagenheimer. I learned to READ on an MSX, and I never stopped coding. 30+ years of C#, .NET and Unity, with games on Steam, Switch, Xbox and mobile.</desc>
+  <style>
+    .screen { fill: #5455ED; }
+    .frame { fill: #1b1b3a; }
+    text { font-family: "Courier New", Consolas, "DejaVu Sans Mono", monospace; font-size: 18px; font-weight: 700; fill: #ffffff; white-space: pre; }
+    .dim { fill: #c7c8ff; }
+    .accent { fill: #ffe66d; }
+    .line { opacity: 0; animation: show 0.01s linear forwards; }
+    .type { clip-path: inset(0 100% 0 0); animation: type var(--d) steps(var(--n)) forwards; animation-delay: var(--t); }
+    .cursor { animation: blink 1s steps(1) infinite; animation-delay: 6.6s; opacity: 0; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .type { animation: none; opacity: 1; clip-path: none; }
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect class="frame" width="860" height="300" rx="18"/>
+  <rect class="screen" x="14" y="14" width="832" height="272" rx="10"/>
+
+  <!-- Boot messages -->
+  <text x="40" y="52" class="line dim" style="animation-delay:0.2s">MSX BASIC version 1.0</text>
+  <text x="40" y="76" class="line dim" style="animation-delay:0.4s">Copyright 1983 by Microsoft</text>
+  <text x="40" y="100" class="line dim" style="animation-delay:0.6s">28815 Bytes free</text>
+  <text x="40" y="124" class="line" style="animation-delay:0.9s">Ok</text>
+
+  <!-- Typed program -->
+  <text x="40" y="148" class="type" style="--n:11;--d:0.7s;--t:1.3s">RUN "CEZAR"</text>
+  <text x="40" y="180" class="type accent" style="--n:26;--d:0.9s;--t:2.3s">Hi! I'm Cezar Wagenheimer.</text>
+  <text x="40" y="204" class="type" style="--n:56;--d:1.5s;--t:3.3s">I learned to READ on an MSX, and I never stopped coding.</text>
+  <text x="40" y="228" class="type" style="--n:57;--d:1.5s;--t:4.9s">30+ years: C#, .NET, Unity. Games on Steam, Switch, Xbox.</text>
+  <text x="40" y="260" class="line" style="animation-delay:6.5s">Ok</text>
+  <rect class="cursor" x="66" y="245" width="11" height="19" fill="#ffffff"/>
+</svg>
